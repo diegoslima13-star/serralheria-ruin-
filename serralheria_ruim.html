@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CERRALHERIA MORT NOSA ALEGRIA - O MELOR DO BRASIL!!!</title>
+<style>
+  body {
+    background-color: lime;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ccircle cx='20' cy='20' r='18' fill='yellow' opacity='0.3'/%3E%3C/svg%3E");
+    font-family: Comic Sans MS, cursive;
+    margin: 0;
+    padding: 0;
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Ctext y='28' font-size='28'%3E💀%3C/text%3E%3C/svg%3E"), auto;
+  }
+
+  /* MARQUEE TOPO */
+  .marquee-top {
+    background: red;
+    color: yellow;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 8px;
+    text-align: center;
+    border: 5px solid blue;
+  }
+
+  /* HEADER HORRÍVEL */
+  .header {
+    background: linear-gradient(to right, purple, orange, red, yellow, purple);
+    text-align: center;
+    padding: 20px;
+    border: 8px dashed black;
+  }
+
+  .titulo {
+    font-size: 52px;
+    color: red;
+    text-shadow: 3px 3px blue, 6px 6px yellow, 9px 9px green;
+    animation: pisca 0.3s infinite;
+    font-weight: 900;
+    text-transform: uppercase;
+  }
+
+  @keyframes pisca {
+    0% { color: red; }
+    25% { color: blue; }
+    50% { color: yellow; }
+    75% { color: lime; }
+    100% { color: red; }
+  }
+
+  .subtitulo {
+    font-size: 18px;
+    color: white;
+    background: black;
+    display: inline-block;
+    padding: 5px 10px;
+    animation: pisca2 1s infinite;
+  }
+
+  @keyframes pisca2 {
+    0%, 100% { background: black; color: white; }
+    50% { background: white; color: black; }
+  }
+
+  /* LOGO GAMBIARROSA */
+  .logo-area {
+    background: yellow;
+    border: 10px solid red;
+    display: inline-block;
+    padding: 15px;
+    margin: 10px;
+    transform: rotate(-5deg);
+    box-shadow: 10px 10px 0px blue;
+  }
+  .logo-emoji { font-size: 80px; animation: spin 2s linear infinite; display: inline-block; }
+  @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+  /* NAV HORROROSO */
+  .nav {
+    background: orange;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 10px;
+    border-top: 5px solid purple;
+    border-bottom: 5px solid purple;
+    justify-content: center;
+  }
+  .nav a {
+    background: red;
+    color: yellow;
+    text-decoration: none;
+    padding: 8px 12px;
+    font-size: 18px;
+    font-weight: bold;
+    border: 3px solid black;
+    transform: rotate(2deg);
+    display: inline-block;
+    box-shadow: 4px 4px 0 blue;
+    transition: none;
+  }
+  .nav a:hover {
+    background: blue;
+    transform: rotate(-3deg) scale(1.2);
+    color: lime;
+  }
+  .nav a:nth-child(2) { transform: rotate(-3deg); background: purple; }
+  .nav a:nth-child(3) { transform: rotate(5deg); background: green; }
+  .nav a:nth-child(4) { transform: rotate(-1deg); background: darkred; }
+
+  /* CONTEUDO */
+  .conteudo {
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  /* SEÇÃO HORRÍVEL */
+  .secao {
+    background: white;
+    border: 5px solid red;
+    margin: 20px 0;
+    padding: 20px;
+    box-shadow: 8px 8px 0 purple;
+  }
+
+  .secao h2 {
+    color: blue;
+    font-size: 32px;
+    text-decoration: underline overline;
+    text-transform: uppercase;
+    background: yellow;
+    display: inline-block;
+    padding: 5px;
+    transform: skewX(-5deg);
+    margin-bottom: 15px;
+  }
+
+  .secao p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.3;
+  }
+
+  /* SERVIÇOS HORROROSOS */
+  .servicos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .servico-card {
+    background: linear-gradient(to bottom, yellow, orange);
+    border: 4px solid purple;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 5px 5px 0 red;
+    transform: rotate(1deg);
+  }
+  .servico-card:nth-child(even) { transform: rotate(-1deg); background: linear-gradient(to bottom, pink, red); }
+  .servico-card h3 {
+    color: blue;
+    font-size: 18px;
+    text-shadow: 1px 1px purple;
+    font-family: Comic Sans MS;
+  }
+  .servico-card p { font-size: 12px; color: black; }
+
+  /* IMAGENS "PROFISSIONAIS" */
+  .img-fake {
+    width: 100%;
+    height: 150px;
+    background: repeating-linear-gradient(
+      45deg,
+      red, red 10px,
+      white 10px, white 20px
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    border: 3px solid black;
+    margin-bottom: 10px;
+  }
+
+  /* DEPOIMENTOS */
+  .depoimento {
+    background: lightblue;
+    border-left: 8px solid red;
+    padding: 15px;
+    margin: 10px 0;
+    border: 3px dashed purple;
+  }
+  .depoimento p { font-style: italic; color: navy; font-size: 15px; }
+  .depoimento .nome { font-weight: bold; color: red; font-size: 18px; }
+  .estrelas { color: gold; font-size: 24px; letter-spacing: -3px; }
+
+  /* CONTADOR MALUQUINHO */
+  .contador {
+    background: black;
+    color: lime;
+    font-family: monospace;
+    font-size: 28px;
+    text-align: center;
+    padding: 15px;
+    border: 5px solid lime;
+    margin: 20px 0;
+    letter-spacing: 5px;
+  }
+
+  /* FORMULARIO PÉSSIMO */
+  .form-pessimo {
+    background: pink;
+    padding: 20px;
+    border: 5px solid red;
+  }
+  .form-pessimo label {
+    display: block;
+    color: purple;
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 15px;
+  }
+  .form-pessimo input, .form-pessimo textarea {
+    background: yellow;
+    border: 3px solid red;
+    padding: 8px;
+    font-family: Comic Sans MS;
+    font-size: 16px;
+    width: 100%;
+    color: blue;
+  }
+  .btn-feio {
+    background: red;
+    color: yellow;
+    border: 5px outset blue;
+    padding: 15px 30px;
+    font-size: 22px;
+    font-family: Comic Sans MS;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    text-shadow: 2px 2px black;
+    box-shadow: 5px 5px 10px black;
+    animation: btn-pula 1s infinite;
+    display: block;
+    width: 100%;
+  }
+  @keyframes btn-pula {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+  }
+  .btn-feio:hover {
+    background: lime;
+    color: red;
+    transform: scale(1.1) rotate(3deg);
+  }
+
+  /* RODAPÉ */
+  footer {
+    background: repeating-linear-gradient(
+      90deg, red 0px, red 20px, blue 20px, blue 40px, yellow 40px, yellow 60px
+    );
+    padding: 20px;
+    text-align: center;
+    border-top: 8px solid black;
+  }
+  footer p {
+    color: white;
+    font-size: 14px;
+    text-shadow: 1px 1px black, -1px -1px black;
+    font-family: Comic Sans MS;
+    background: rgba(0,0,0,0.5);
+    display: inline-block;
+    padding: 5px 10px;
+  }
+
+  /* POPUP CHATO */
+  .popup {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: yellow;
+    border: 5px solid red;
+    padding: 20px;
+    z-index: 9999;
+    animation: popup-shake 0.5s infinite;
+    max-width: 250px;
+    box-shadow: 0 0 30px red;
+  }
+  @keyframes popup-shake {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-2deg); }
+    75% { transform: rotate(2deg); }
+  }
+  .popup h3 { color: red; font-size: 18px; margin-bottom: 10px; text-align: center; }
+  .popup p { font-size: 13px; color: black; text-align: center; }
+  .popup-close {
+    position: absolute;
+    top: 5px;
+    right: 8px;
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 2px 6px;
+    font-size: 14px;
+  }
+  .popup .promo {
+    background: red;
+    color: yellow;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 5px;
+    animation: pisca 0.5s infinite;
+  }
+
+  /* VISITANTES FAKE */
+  .online-counter {
+    background: green;
+    color: white;
+    text-align: center;
+    padding: 5px;
+    font-size: 13px;
+    font-family: monospace;
+  }
+
+  /* BANNER GIRATÓRIO */
+  .banner-promo {
+    background: red;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    border: 5px solid yellow;
+    animation: pisca 0.8s infinite;
+    margin: 10px 0;
+  }
+
+  @media (max-width: 600px) {
+    .servicos-grid { grid-template-columns: 1fr; }
+    .titulo { font-size: 30px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ONLINE COUNTER FAKE -->
+<div class="online-counter">
+  👁️ <span id="online">1.247</span> pessoas OLHANDO esse site AGORA!!!
+</div>
+
+<!-- MARQUEE -->
+<div class="marquee-top">
+  <marquee behavior="alternate">
+    ⚡🔥 PROMOÇÃO IMPERDÍVEL!!! PORTÃO COM 50% OFF ESSA SEMANA!!! LIGUE AGORA!!! ☎️ (62) 9999-0000 🔥⚡ SERVIÇO GARANTIDO OU DEVOLVEMOS O DINHEIRO**** 💀💀💀
+  </marquee>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="logo-area">
+    <span class="logo-emoji">💀</span>
+  </div>
+  <div class="titulo">CERRALHERIA<br>MORT NOSA ALEGRIA!!!</div>
+  <div class="subtitulo">⚠️ O MELOR DA CIDADE DE GOIANIA GOIS BRASIL ⚠️</div>
+  <br>
+  <div style="color:white; font-size:14px; background:red; display:inline-block; padding:5px;">
+    ★★★★★ AVALIADO COM 5 ESTRELAS NO ORKUT ★★★★★
+  </div>
+</div>
+
+<!-- NAVEGAÇÃO -->
+<nav class="nav">
+  <a href="#">🏠 PAGINA INICIO</a>
+  <a href="#">🔩 SERVISO</a>
+  <a href="#">📞 CONTATO NOS</a>
+  <a href="#">💰 ORSAMETO</a>
+  <a href="#">🏆 QUEM SOMOS</a>
+</nav>
+
+<!-- CONTEÚDO -->
+<div class="conteudo">
+
+  <!-- BANNER PROMOÇÃO -->
+  <div class="banner-promo">
+    🚨 ATENÇÃO!!! ÚLTIMAS VAGAS PARA ORÇAMENTO GRÁTIS!!! NÃO PERCA!!! 🚨
+  </div>
+
+  <!-- SOBRE -->
+  <div class="secao">
+    <h2>📜 SOBRE A EMPRESA NOS</h2>
+    <p>
+      A Cerralheria Mort Nosa Alegria e a MELHOR cerralheria DE TODO O BRASIL e talvez o mundo. Nos trabalhamos com ferro, aco e outras coisas de metal a mais de <strong><font color="red">30 anos</font></strong> (mais ou menos). Nosso dono o Sr. Zé Carlos aprendeu a soldar assistindo video no youtube e hoje é <u>CRAQUE</u> no serviço. Aceitamos PIX, dinheiro, troca por frango ou promissória.
+    </p>
+    <br>
+    <p style="color:red; font-size:20px; font-weight:bold; text-align:center;">
+      *** QUALIDADE GARANTIDA OU GARANTIDA QUALIDADE ***
+    </p>
+    <p style="font-size:11px; color:gray;">
+      *garantia sujeita a disponibilidade e humor do serralheiro. não inclui fins de semana, dias chuvosos ou jogos do flamengo.
+    </p>
+  </div>
+
+  <!-- CONTADOR MALUQUINHO -->
+  <div class="contador" id="contador">
+    VISITAS: <span id="visitas">00047291</span>
+  </div>
+
+  <!-- SERVIÇOS -->
+  <div class="secao">
+    <h2>🔧 SERVICOS QUE NOS FAZ</h2>
+    <div class="servicos-grid">
+      <div class="servico-card">
+        <div class="img-fake">🚪</div>
+        <h3>PORTAO</h3>
+        <p>Fazemos portão de todo tipo. Bonito ou feio, tanto faz. Fica pronto quando ficar.</p>
+      </div>
+      <div class="servico-card">
+        <div class="img-fake">🏗️</div>
+        <h3>ESTRUTURA METALICA</h3>
+        <p>Telhado de metal etc. Resistente a chuva (quase sempre). Perguntamos depois se gostou.</p>
+      </div>
+      <div class="servico-card">
+        <div class="img-fake">🔩</div>
+        <h3>ESCADA</h3>
+        <p>Escada pra subir e tambem pra descer. Corrimão opcional por mais R$50.</p>
+      </div>
+      <div class="servico-card">
+        <div class="img-fake">🛡️</div>
+        <h3>GRADE DE JANELA</h3>
+        <p>Grade pra ninguem entrar (ou sair). Funciona na maioria das vezes.</p>
+      </div>
+      <div class="servico-card">
+        <div class="img-fake">⚡</div>
+        <h3>CONSERTO</h3>
+        <p>Consertamos qualquer coisa de ferro. Se não tiver jeito a gente finge que não viu.</p>
+      </div>
+      <div class="servico-card">
+        <div class="img-fake">✨</div>
+        <h3>OUTROS SERVICO</h3>
+        <p>Outras coisas que não lembramos agora mas fazemos sim senhor pode perguntar.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- DEPOIMENTOS SUSPEITOS -->
+  <div class="secao">
+    <h2>💬 DEPOIMENTO DE CLIENTE REAL (verdadeiros)</h2>
+
+    <div class="depoimento">
+      <div class="estrelas">★★★★★</div>
+      <p>"Muito bom otimo excelente maravilhoso. O portao ficou igual ao que eu pedi so que diferente. Recomendo muito!!!!"</p>
+      <div class="nome">— João da Silva Santos (cliente satisfeito)</div>
+    </div>
+
+    <div class="depoimento">
+      <div class="estrelas">★★★★★</div>
+      <p>"Eu nem usei o servico mas olhei o site e achei lindo. Com certeza e o melhor do brasil posso garantir."</p>
+      <div class="nome">— Maria Aparecida Souza Pereira (cliente muito satisfeita)</div>
+    </div>
+
+    <div class="depoimento">
+      <div class="estrelas">★★★★★</div>
+      <p>"Mandei fazer uma grade e o serralheiro cantou uma musica enquanto trabalhava. 5 estrelas pela musica."</p>
+      <div class="nome">— Carlos Eduardo (primo do dono, não tem conflito de interesse)</div>
+    </div>
+
+    <div class="depoimento">
+      <div class="estrelas">★★★★★</div>
+      <p>"Meu cachorro tentou morder o portão e não conseguiu. Sinal que é resistente. Timo produto!!!"</p>
+      <div class="nome">— Anonimo (real)</div>
+    </div>
+  </div>
+
+  <!-- TABELA DE PREÇOS CONFUSA -->
+  <div class="secao">
+    <h2>💲 TABELA DE PRECO (pode mudar)</h2>
+    <table style="width:100%; border-collapse:collapse; font-family: Comic Sans MS;">
+      <tr style="background:red; color:yellow; font-size:18px;">
+        <th style="border:3px solid black; padding:10px;">PRODUTO</th>
+        <th style="border:3px solid black; padding:10px;">PRECO</th>
+        <th style="border:3px solid black; padding:10px;">TEMPO</th>
+      </tr>
+      <tr style="background:yellow;">
+        <td style="border:2px solid red; padding:8px;">Portão Pequeno</td>
+        <td style="border:2px solid red; padding:8px; color:green; font-weight:bold;">R$ 800 a R$ 3000</td>
+        <td style="border:2px solid red; padding:8px;">1 semana (ou mais)</td>
+      </tr>
+      <tr style="background:lightgreen;">
+        <td style="border:2px solid red; padding:8px;">Portão Grande</td>
+        <td style="border:2px solid red; padding:8px; color:green; font-weight:bold;">R$ 1500 a R$ 6000</td>
+        <td style="border:2px solid red; padding:8px;">2 semanas (ou mais)</td>
+      </tr>
+      <tr style="background:pink;">
+        <td style="border:2px solid red; padding:8px;">Escada Inox</td>
+        <td style="border:2px solid red; padding:8px; color:green; font-weight:bold;">Consulte</td>
+        <td style="border:2px solid red; padding:8px;">Depende</td>
+      </tr>
+      <tr style="background:lightblue;">
+        <td style="border:2px solid red; padding:8px;">Outros</td>
+        <td style="border:2px solid red; padding:8px; color:green; font-weight:bold;">A combinar*</td>
+        <td style="border:2px solid red; padding:8px;">Quando der</td>
+      </tr>
+    </table>
+    <p style="font-size:10px; color:gray; margin-top:5px;">
+      *precos podem variar sem aviso. nao incluem frete, instalacao, tinta, parafusos, bom dia e outros itens avulsos.
+    </p>
+  </div>
+
+  <!-- FORMULÁRIO HORRÍVEL -->
+  <div class="secao">
+    <h2>📬 FALE COM NOS (formulario)</h2>
+    <div class="form-pessimo">
+      <label>SEU NOME COMPLETO COM SOBRENOME:</label>
+      <input type="text" placeholder="Digite seu nome aqui nesse campo">
+
+      <label>SEU NUMERO DE TELEFONE CELULAR:</label>
+      <input type="text" placeholder="(XX) X XXXX-XXXX">
+
+      <label>SEU EMAIL SE VOCE TIVER:</label>
+      <input type="text" placeholder="email@exemplo.com.br.net">
+
+      <label>O QUE VOCE QUER? (explique bem explicado):</label>
+      <textarea rows="4" placeholder="Escreva aqui o que voce quer fazer de metal..."></textarea>
+
+      <label>COMO FICOU SABENDO DE NOS?</label>
+      <select style="background:yellow; border:3px solid red; padding:8px; font-family:Comic Sans MS; font-size:16px; width:100%; color:blue;">
+        <option>Selecione uma opcao</option>
+        <option>Meu vizinho falou</option>
+        <option>Google (o site de pesquisa)</option>
+        <option>Instagram do meu tio</option>
+        <option>Placa na rua</option>
+        <option>Sonhei com a empresa</option>
+        <option>Outro motivo</option>
+      </select>
+
+      <button class="btn-feio" onclick="alert('FORMULARIO ENVIADO!!! Ligue pra gente no (62) 9999-0000 pra confirmar o envio!!!')">
+        🚀 CLICAR AQUI PRA ENVIAR AGORA!!! 🚀
+      </button>
+    </div>
+  </div>
+
+</div>
+
+<!-- RODAPÉ -->
+<footer>
+  <p>© 2024 CERRALHERIA MORT NOSA ALEGRIA LTDA ME EPP</p>
+  <br>
+  <p>Rua das Serralherias, 666 - Goiania - GO - Brasil - America do Sul - Planeta Terra</p>
+  <br>
+  <p style="font-size:11px;">
+    Todos os direitos reservados e tambem os esquerdos. Proibido copiar, reproduzir, imprimir, fotografar, olhar com má intenção ou falar mal desse site.
+  </p>
+  <br>
+  <p>
+    🌐 Este site foi feito no Bloco de Notas por Claudinho, sobrinho do dono, 14 anos, muito talentoso.
+  </p>
+</footer>
+
+<!-- POPUP CHATO -->
+<div class="popup" id="popup">
+  <button class="popup-close" onclick="document.getElementById('popup').style.display='none'">X</button>
+  <h3>🔥 NÃO VAI EMBORA!!! 🔥</h3>
+  <div class="promo">50% OFF!!!</div>
+  <p>Fale com a gente AGORA e ganhe desconto especial de 50% (sujeito a disponibilidade e bom humor)</p>
+  <br>
+  <button onclick="alert('Obrigado!! Ligue (62) 9999-0000')" style="background:red; color:white; border:none; padding:10px; width:100%; font-family:Comic Sans MS; font-size:16px; font-weight:bold; cursor:pointer;">
+    QUERO O DESCONTO!!!
+  </button>
+</div>
+
+<script>
+  // Contador fake de visitantes
+  let visitas = 47291;
+  setInterval(() => {
+    visitas += Math.floor(Math.random() * 3);
+    document.getElementById('visitas').textContent = String(visitas).padStart(8, '0');
+  }, 2000);
+
+  // Online fake
+  setInterval(() => {
+    const online = 1200 + Math.floor(Math.random() * 100);
+    document.getElementById('online').textContent = online.toLocaleString('pt-BR');
+  }, 3000);
+</script>
+
+</body>
+</html>
